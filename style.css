@@ -1,0 +1,81 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://localhost:8081/
+Subject: HYDRA TARGET
+Date: Mon, 8 Jun 2026 15:05:04 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--WVAhyjHYWouhaMiyjv1ez7hhuIOIaB7S1itlZLFTzk----"
+
+
+------MultipartBoundary--WVAhyjHYWouhaMiyjv1ez7hhuIOIaB7S1itlZLFTzk----
+Content-Type: text/html
+Content-ID: <frame-0ECECA3672420235507D3A4D56E73C01@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://localhost:8081/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-5722b4c1-da13-4032-b4a1-3413a59d6ead@mhtml.blink" />  
+      
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>HYDRA TARGET</title>  
+      
+</head>  
+<body>  
+  
+<div class="container">  
+    <h1>HYDRA TARGET</h1>  
+      
+    <div class="input-group">  
+        <label>Username</label>  
+        <input type="text" id="username" placeholder="Enter Username">  
+    </div>  
+      
+    <div class="input-group">  
+        <label>Target</label>  
+        <input type="text" id="target" placeholder="Enter Target">  
+    </div>  
+      
+    <div class="input-group">  
+        <label>Password</label>  
+        <input type="password" id="password" placeholder="Enter Password">  
+    </div>  
+      
+    <button class="login-btn">LOGIN</button>  
+      
+    <div id="liveClock">15:05:04</div>  
+</div>  
+  
+  
+  
+  
+
+</body></html>
+------MultipartBoundary--WVAhyjHYWouhaMiyjv1ez7hhuIOIaB7S1itlZLFTzk----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-5722b4c1-da13-4032-b4a1-3413a59d6ead@mhtml.blink
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; }
+
+body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background-color: rgb(0, 0, 0); color: rgb(0, 255, 0); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+
+.container { text-align: center; padding: 20px; border: 2px solid rgb(0, 255, 0); border-radius: 15px; box-shadow: rgb(0, 255, 0) 0px 0px 20px; background: rgb(5, 5, 5); width: 90%; max-width: 400px; }
+
+h1 { margin-bottom: 20px; font-size: 24px; text-shadow: rgb(0, 255, 0) 0px 0px 10px; }
+
+.input-group { margin-bottom: 15px; text-align: left; }
+
+label { display: block; margin-bottom: 5px; font-size: 14px; }
+
+input { width: 100%; padding: 10px; background: rgb(17, 17, 17); border: 1px solid rgb(0, 255, 0); color: rgb(0, 255, 0); border-radius: 5px; outline: none; }
+
+input:focus { box-shadow: rgb(0, 255, 0) 0px 0px 10px; }
+
+.login-btn { width: 100%; padding: 12px; background: rgb(0, 255, 0); color: rgb(0, 0, 0); border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+
+.login-btn:hover { background: rgb(0, 255, 0); box-shadow: rgb(0, 255, 0) 0px 0px 15px; }
+
+#liveClock { margin-top: 15px; font-size: 14px; color: rgb(136, 136, 136); }
+------MultipartBoundary--WVAhyjHYWouhaMiyjv1ez7hhuIOIaB7S1itlZLFTzk------
